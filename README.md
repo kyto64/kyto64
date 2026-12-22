@@ -37,7 +37,7 @@ kyto is a software engineer based in Fukuoka, Japan, leaning backend. He works f
 - Data - PostgreSQL, MySQL, Redis, DynamoDB
 - Infrastructure - AWS, Terraform, Docker, Cloudflare Workers, GitHub Actions
 - Testing & observability - RSpec, Pytest, Datadog, Sentry, New Relic
-- AI-driven development - Humans and AI work from the same specs and rules — Claude Code routines implement in the cloud, a personal AI assistant coordinates and reviews, and the human keeps the decisions
+- AI-driven development - Claude Code routines implement in the cloud, an AI assistant coordinates, humans decide
 
 ## ✉️ Work with me
 
